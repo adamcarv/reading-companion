@@ -2,7 +2,7 @@
 
 Make an illustrated study page for any book you own. It retells the whole plot so that you can bring the book back a year later, sets out what the book is arguing and how, shows the evidence, and gives the best case against its own readings.
 
-**See one:** [Blood Meridian by Cormac McCarthy](https://adamcarv.github.io/reading-companion/skills/reading-companion/examples/blood-meridian.html). It tells the whole plot.
+**Visit [the library](https://adamcarv.github.io/reading-companion/).** The first book on the shelf is [Blood Meridian by Cormac McCarthy](https://adamcarv.github.io/reading-companion/skills/reading-companion/examples/blood-meridian.html).
 
 ## Three ways to use it
 
