@@ -1,0 +1,14 @@
+{
+  "name": "reading-companion",
+  "owner": { "name": "adamcarv" },
+  "metadata": { "description": "Make an illustrated study page for any book you own." },
+  "plugins": [
+    {
+      "name": "reading-companion",
+      "source": "./",
+      "description": "Builds a one-page companion to a book: full synopses, a map, who is alive when, arguments with evidence, passages to reread, and the case against each reading.",
+      "license": "MIT",
+      "keywords": ["books", "reading", "literature", "study"]
+    }
+  ]
+}

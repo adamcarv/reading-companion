@@ -1,0 +1,8 @@
+{
+  "name": "reading-companion",
+  "version": "1.0.0",
+  "description": "Make an illustrated study page for any book you own.",
+  "author": { "name": "adamcarv" },
+  "homepage": "https://github.com/adamcarv/reading-companion",
+  "license": "MIT"
+}
